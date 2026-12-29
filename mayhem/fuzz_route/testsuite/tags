@@ -1,0 +1,2 @@
+cpu.load;host=a;dc=b 1.0 1700000000
+metric;tag=val 5 5
